@@ -1,0 +1,14 @@
+{
+    "system": {
+        "video_source": 0,
+        "debug_mode": true
+    },
+    "analytics": {
+        "fall_threshold": 15,
+        "history_buffer_size": 30
+    },
+    "emergency_contacts": [
+        {"name": "Building Security", "phone": "+1-800-555-0199"},
+        {"name": "Primary Caregiver", "phone": "+1-800-555-0100"}
+    ]
+}

@@ -1,0 +1,16 @@
+# Environments
+venv/
+env/
+__pycache__/
+
+# Databases
+*.db
+*.sqlite3
+fall_incidents.db
+
+# Logs and media
+logs/
+saved_footages/
+
+# OS generated files
+.DS_Store
